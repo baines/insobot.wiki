@@ -52,7 +52,7 @@ Some modules also have their own runtime configuration stored in the modules/dat
 
 ### miscellaneous
 + **INSOBOT_NO_CRAZY_TIMESTAMPS**
-    - if set, don't do the weird rebinding of stderr/stdout to a pipe that a separate thread reads from to add tiem stamps...
+    - if set, don't do the weird rebinding of stderr/stdout to a pipe that a separate thread reads from and adds timestamps to...
 + **INSOBOT_NO_AUTO_RESTART**
     - if set, wait for a key via getchar before reconnecting in the event of a disconnect instead of doing it automatically.
 + **IRC_IS_TWITCH**
