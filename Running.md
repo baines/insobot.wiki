@@ -3,7 +3,7 @@ insobot uses a config.h file as well as several environment variables for config
 The recommended way of running it is to make a copy of `insobot.sh.example` and edit it to set whichever address, port, nick, channels, etc, you want.
 
 Edit `config.h` to change the owner (default admin), the prefix character for commands, and the rate limit.
-As I write this page I'm wondering why I chose to use both a config.h and exported variables... maybe this will change in the future, ¯\\_(ツ)_/¯
+As I write this page I'm wondering why I chose to use both a config.h and exported variables... maybe this will change in the future, ¯\\\_(ツ)\_/¯
 
 Some modules also have their own runtime configuration stored in the modules/data/ directory. See the [File Formats](https://github.com/baines/insobot/wiki/File_Formats) page for details.
 
