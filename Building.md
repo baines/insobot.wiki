@@ -21,5 +21,4 @@ Certain modules have additional dependencies:
 + mod_imgmacro:
     - libcairo
 
-By default, the makefile will try to build all the modules, and so requires all the above libraries.
-If you want to avoid building with some of these dependencies (because you don't need the associated modules), then currently you'll have to remove the corresponding .c files and -l lines from the makefile.
+The makefile now detects if any of these dependencies are missing, and skips building the associated modules if so.
