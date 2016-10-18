@@ -41,6 +41,8 @@ Some modules also have their own runtime configuration stored in the modules/dat
     - access token for this username [from here](https://github.com/settings/tokens)
 + **INSOBOT_GIST_ID**
     - the id/hash of the gist to store quotes in. Easiest way is to manually make one and copy from the URL.
++ **INSOBOT_QUOTES_DEFAULT_CHAN**
+    - if you want the quote commands, when not given a channel, to act on a specific channel instead of the current one, set this to that channel.
 
 ### mod_imagemacro
 + **INSOBOT_IMGUR_CLIENT_ID**
