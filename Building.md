@@ -12,7 +12,7 @@ The main executable depends on:
 
 Certain modules have additional dependencies:
 
-+ mod_linkinfo, mod_twitch, mod_quotes and mod_imgmacro:
++ mod_linkinfo, mod_twitch, mod_quotes, mod_imgmacro and others:
     - libyajl
 
 + mod_markov:
@@ -21,4 +21,11 @@ Certain modules have additional dependencies:
 + mod_imgmacro:
     - libcairo
 
-The makefile now detects if any of these dependencies are missing, and skips building the associated modules if so.
+zlib and cairo are optional, and mod_markov and mod_imgmacro are skipped by the makefile if they're not available.
+
+## Choosing modules
+You can now select a subset of the modules to build by setting the `MODULES` variable in `src/Makefile`, or better yet, in the `src/config.mk` file. This latter file isn't in git, so won't get overwritten.
+
+For a minimal set of modules, try this in src/config.mk:
+`MODULES := meta admin chans whitelist linkinfo`
+But you'll probably want to add more.
