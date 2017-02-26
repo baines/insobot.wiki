@@ -1,5 +1,6 @@
 * [Building](Building)
     * [Dependencies](Building#dependencies)
+    * [Choosing Modules](Building#choosing-modules)
 * [Running](Running)
     * [Environment Variables](Running#environment-variables)
 * [File Formats](File_Formats)
