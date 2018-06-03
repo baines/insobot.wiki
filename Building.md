@@ -27,5 +27,5 @@ zlib and cairo are optional, and mod_markov and mod_imgmacro are skipped by the 
 You can now select a subset of the modules to build by setting the `MODULES` variable in `src/Makefile`, or better yet, in the `src/config.mk` file. This latter file isn't in git, so won't get overwritten.
 
 For a minimal set of modules, try this in src/config.mk:
-`MODULES := meta admin chans whitelist linkinfo`
+`MODULES := core whitelist linkinfo`
 But you'll probably want to add more.
