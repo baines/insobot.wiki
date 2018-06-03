@@ -1,9 +1,6 @@
-insobot uses a config.h file as well as several environment variables for configuration.
+insobot uses several environment variables for configuration (and a config.h for more advanced configuration)
 
 The recommended way of running it is to make a copy of `insobot.sh.example` and edit it to set whichever address, port, nick, channels, etc, you want.
-
-Edit `config.h` to change the owner (default admin), the prefix character for commands, and the rate limit.
-As I write this page I'm wondering why I chose to use both a config.h and exported variables... maybe this will change in the future, ¯\\\_(ツ)\_/¯
 
 Some modules also have their own runtime configuration stored in the modules/data/ directory. See the [File Formats](https://github.com/baines/insobot/wiki/File_Formats) page for details.
 
@@ -15,6 +12,8 @@ Some modules also have their own runtime configuration stored in the modules/dat
     - username for the server.
 + **IRC_CHAN**
     - comma separated list of channels to join
++ **IRC_ADMIN**
+    - name of the main admin for the bot (that's you! (probably))
 + **IRC_PORT**
     - port for the server (defaults to 6667)
 + **IRC_PASS**
@@ -53,8 +52,8 @@ Some modules also have their own runtime configuration stored in the modules/dat
     - the "delete hash" that is returned when creating the album, used to add images to it.
 
 ### miscellaneous
-+ **INSOBOT_NO_CRAZY_TIMESTAMPS**
-    - if set, don't do the weird rebinding of stderr/stdout to a pipe that a separate thread reads from and adds timestamps to...
++ **INSOBOT_NO_FORK*
+    - if set, don't fork a child process (no crash-restarting or stdout timestamps). Useful for debugging.
 + **INSOBOT_NO_AUTO_RESTART**
     - if set, wait for a key via getchar before reconnecting in the event of a disconnect instead of doing it automatically.
 + **IRC_IS_TWITCH**
