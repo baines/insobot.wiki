@@ -1,4 +1,5 @@
 * [Quickstart](Quickstart)
+    * [Twitch setup](Twitch-setup)
 * [Building](Building)
     * [Dependencies](Building#dependencies)
     * [Choosing Modules](Building#choosing-modules)
