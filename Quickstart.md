@@ -9,3 +9,5 @@
 
 You probably won't want all the modules though, like hmnrss or hmninfo, so have a look at the `MODULES` var [documentation here](https://github.com/baines/insobot/wiki/Building#choosing-modules)
 
+**See [this page](Twitch-setup) for a more complete set-up guide for twitch.tv's chat**
+
