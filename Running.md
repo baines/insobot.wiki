@@ -52,7 +52,7 @@ Some modules also have their own runtime configuration stored in the modules/dat
     - the "delete hash" that is returned when creating the album, used to add images to it.
 
 ### miscellaneous
-+ **INSOBOT_NO_FORK*
++ **INSOBOT_NO_FORK**
     - if set, don't fork a child process (no crash-restarting or stdout timestamps). Useful for debugging.
 + **INSOBOT_NO_AUTO_RESTART**
     - if set, wait for a key via getchar before reconnecting in the event of a disconnect instead of doing it automatically.
