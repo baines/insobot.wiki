@@ -9,13 +9,13 @@ This will explain how to use insobot as (the basis for) your own bot on Twitch.
 ## Initial Setup
 
 To start with, read the [Quickstart](quickstart) guide.
-You'll need to clone the repo somewhere, run `make`, and then begin editing a copy of `insobot.sh.example` like it says.
+You'll need to clone the repo somewhere, run `make`, and then begin editing a copy of `insobot.sh.example` like it says. TIP: If you name the copy `start-twitch.sh` or anything beginning with `start-` it'll be excluded from git.
 
-Inside this file:    
+Inside this new file:    
 
 **set `IRC_SERV` to 'irc.chat.twitch.tv'.**    
 **set `IRC_USER` to the lowercase twitch username you want the bot to run as.**    
-(*You probably want to create a new twitch account specifially for the bot*)
+(*You probably want to create a new twitch account specifically for the bot*)
 
 **set `IRC_CHAN` to your lowercase twitch username prefixed with a `#`.**    
 This will be the initial channel that the bot joins whens it starts up. You can add multiple channels here separated by commas, but don't worry about it too much as you can use `!join` later if needed.
